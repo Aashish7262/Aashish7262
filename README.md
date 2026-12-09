@@ -159,9 +159,7 @@ I'm a Computer Science undergraduate passionate about building scalable backend 
 ## 🏆 Achievements
 
 - 🥇 Best Problem Solver Award — Lemma Technologies (2026)
-- 💻 Solved 1,000+ problems on LeetCode
 - 📈 LeetCode contest rating: 1650+ | Top 15%
-- 🏅 Earned 17 LeetCode contest medals
 - 💡 Solved 300 problems on GeeksforGeeks
 - 🎓 CGPA: 9.4/10
 - 🔬 Achieved 99% prediction accuracy in an Air Quality Prediction research project

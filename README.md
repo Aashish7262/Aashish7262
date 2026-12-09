@@ -73,11 +73,7 @@ I'm a Computer Science undergraduate passionate about building scalable backend 
 ![TomTom](https://img.shields.io/badge/TomTom_API-E50012?style=for-the-badge)
 ![Hex Indexing](https://img.shields.io/badge/Hex_Indexing-6366F1?style=for-the-badge)
 
-### Currently Learning
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-2563EB?style=for-the-badge)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-9333EA?style=for-the-badge)
 
 ---
 

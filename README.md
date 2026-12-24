@@ -104,6 +104,19 @@ I'm a Computer Science undergraduate passionate about building scalable backend 
 
 ## 🚀 Featured Projects
 
+### 🛒 eCommerce Microservices Platform (Java)
+
+- Built Spring Boot services for users, products, orders and notifications, with cart management in the order service.
+- Used Spring Cloud Gateway to route API requests, Eureka for service discovery and Spring Cloud Config for centralized configuration.
+- Migrated order notifications from RabbitMQ to Apache Kafka using Spring Cloud Stream. The order service publishes an event after checkout commits, and the notification service consumes it asynchronously.
+- Added a Resilience4j circuit breaker for product lookups and configured Zipkin to trace requests across services.
+
+**Tech Stack:** Java, Spring Boot, Spring Cloud, PostgreSQL, MongoDB, Apache Kafka, Resilience4j, Zipkin
+
+[View source on GitHub](https://github.com/Aashish7262/ecommerce-microservices)
+
+---
+
 ### 🌍 Insurance Recommendation Engine
 
 - Integrated Indian traffic and geospatial datasets using hex indexing.
